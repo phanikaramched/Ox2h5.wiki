@@ -7,3 +7,6 @@ Export the data in Aztec to a .ctf file along with patterns as .tiff (the patter
 The input parameters in the ox2h5.m script enable selection of the ctf file and corresponding patterns.
 A stitched .h5 file is obtained that can be used with xEBSD v3.
 -- Phani
+
+
+Uses Natural order sort for unprocessed images folder --- code from https://uk.mathworks.com/matlabcentral/fileexchange/47434-natural-order-filename-sort
